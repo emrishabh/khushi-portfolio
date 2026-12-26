@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khushi · Designer in Lucknow</title>
+<meta name="description" content="Portfolio of Khushi, a designer based in Lucknow.">
+<style>
+:root{--bg:#f7f1e8;--ink:#2b2230;--soft:#6d6172;--rose:#b4436c;--teal:#1f6f6a;--gold:#c8952f;--card:#fffaf3}
+[data-theme="dark"]{--bg:#19141d;--ink:#f3ecf0;--soft:#b7aabb;--rose:#ef84ab;--teal:#6cc7bf;--gold:#e6b759;--card:#231c29}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.logo{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15}
+a{color:inherit}
+.wrap{width:min(1080px,100% - 40px);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:22px 0}
+.logo{font-size:1.6rem;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;align-items:center;flex-wrap:wrap}
+nav a{text-decoration:none}
+nav a:hover{color:var(--rose)}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--ink);background:none;color:var(--ink);border-radius:99px;padding:8px 20px;text-decoration:none;display:inline-block}
+.btn.fill{background:var(--rose);border-color:var(--rose);color:var(--bg)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;padding:56px 0 80px}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.8rem)}
+.hero em{color:var(--rose)}
+.hero p{color:var(--soft);margin:22px 0 30px;max-width:46ch}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.arch{border-radius:999px 999px 18px 18px;border:2px solid var(--gold);padding:14px}
+.arch svg{display:block;width:100%;border-radius:999px 999px 10px 10px;background:var(--teal)}
+section{padding:64px 0}
+h2{font-size:2.3rem;margin-bottom:8px}
+.sub{color:var(--soft);margin-bottom:30px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.filters button{border-color:color-mix(in srgb,var(--ink) 25%,transparent)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:var(--card);border-radius:18px;overflow:hidden;transition:transform .2s}
+.card:hover{transform:translateY(-6px)}
+.card[hidden]{display:none}
+.card svg{display:block;width:100%;height:200px}
+.card div{padding:18px 20px 22px}
+.card small{color:var(--teal);text-transform:uppercase;letter-spacing:.08em}
+.card p{color:var(--soft);font-size:.95rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;list-style:none;margin-top:18px}
+.chips li{border:1px solid var(--gold);border-radius:99px;padding:5px 15px}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;padding:14px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
+.steps li::before{content:"0" counter(s);color:var(--rose);font-family:Georgia,serif;margin-right:16px}
+.contact{background:var(--card);border-radius:28px;padding:44px}
+form{display:grid;gap:14px;max-width:520px}
+input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);border-radius:12px;padding:12px 14px;width:100%}
+form .btn{justify-self:start}
+#note{color:var(--teal);min-height:1.6em}
+footer{padding:40px 0;text-align:center;color:var(--soft)}
+@media (max-width:760px){.hero,.about{grid-template-columns:1fr}.arch{max-width:340px;margin:auto}.contact{padding:26px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+  <a class="logo" href="#top">Khushi<span style="color:var(--rose)">.</span></a>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><button id="theme" type="button">Dark mode</button></li>
+  </ul>
+</nav>
+</header>
+
+<main class="wrap" id="top">
+<div class="hero">
+  <div>
+    <p id="greet" style="margin:0 0 8px">Namaste</p>
+    <h1>I'm Khushi, a <em>designer</em> from Lucknow.</h1>
+    <p>I make brands, screens and prints that feel warm and clear, with a little of the city's nazakat in every detail.</p>
+    <div class="actions">
+      <a class="btn fill" href="#work">See my work</a>
+      <a class="btn" href="#contact">Say hello</a>
+    </div>
+  </div>
+  <div class="arch">
+    <svg viewBox="0 0 300 380" role="img" aria-label="Flower pattern inspired by Lucknow chikankari embroidery">
+      <defs>
+        <g id="flower" fill="none" stroke="#fdf6ec" stroke-width="2">
+          <ellipse cy="-20" rx="9" ry="18"/><ellipse cy="-20" rx="9" ry="18" transform="rotate(60)"/><ellipse cy="-20" rx="9" ry="18" transform="rotate(120)"/><ellipse cy="-20" rx="9" ry="18" transform="rotate(180)"/><ellipse cy="-20" rx="9" ry="18" transform="rotate(240)"/><ellipse cy="-20" rx="9" ry="18" transform="rotate(300)"/><circle r="6" fill="#e6b759" stroke="none"/>
+        </g>
+      </defs>
+      <use href="#flower" transform="translate(150 170) scale(2.3)"/>
+      <use href="#flower" transform="translate(65 300)"/>
+      <use href="#flower" transform="translate(235 300)"/>
+      <use href="#flower" transform="translate(150 325) scale(.7)"/>
+      <use href="#flower" transform="translate(70 80) scale(.6)"/>
+      <use href="#flower" transform="translate(230 80) scale(.6)"/>
+      <path d="M20 250Q85 215 150 265T280 250" fill="none" stroke="#fdf6ec" stroke-dasharray="3 7" stroke-width="2"/>
+    </svg>
+  </div>
+</div>
+
+<section id="work">
+  <h2>Selected concepts</h2>
+  <p class="sub">Sample concept projects, inspired by Lucknow.</p>
+  <div class="filters">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="brand" aria-pressed="false">Branding</button>
+    <button type="button" data-f="ui" aria-pressed="false">App design</button>
+    <button type="button" data-f="print" aria-pressed="false">Print</button>
+  </div>
+  <div class="grid">
+    <article class="card" data-c="brand">
+      <svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="#b4436c"/><circle cx="150" cy="100" r="62" fill="#f7f1e8"/><text x="150" y="112" text-anchor="middle" font-family="Georgia" font-size="34" fill="#b4436c">Chikan</text></svg>
+      <div><small>Branding</small><h3>Chikan Studio</h3><p>Identity idea for a hand-embroidery label.</p></div>
+    </article>
+    <article class="card" data-c="ui">
+      <svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="#1f6f6a"/><rect x="105" y="20" width="90" height="200" rx="16" fill="#f7f1e8"/><rect x="117" y="42" width="66" height="48" rx="8" fill="#c8952f"/><rect x="117" y="102" width="66" height="10" rx="5" fill="#2b2230"/><rect x="117" y="122" width="46" height="10" rx="5" fill="#6d6172"/><rect x="117" y="150" width="66" height="24" rx="12" fill="#b4436c"/></svg>
+      <div><small>App design</small><h3>Tunday Trail</h3><p>A food-walk app for old Lucknow lanes.</p></div>
+    </article>
+    <article class="card" data-c="print">
+      <svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="#c8952f"/><path d="M80 200V100Q80 35 150 20Q220 35 220 100V200Z" fill="#2b2230"/><path d="M115 200V120Q115 80 150 68Q185 80 185 120V200Z" fill="#f7f1e8"/></svg>
+      <div><small>Print</small><h3>Darwaza Posters</h3><p>Poster series on the city's great gateways.</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div>
+    <h2>About me</h2>
+    <p>I'm a designer living in Lucknow. I like simple layouts, rich colour and work that people understand at first glance.</p>
+    <ul class="chips"><li>Branding</li><li>UI design</li><li>Posters</li><li>Social media</li><li>Illustration</li></ul>
+  </div>
+  <div>
+    <h2>How I work</h2>
+    <ol class="steps">
+      <li>Listen to what you need</li>
+      <li>Sketch a few directions</li>
+      <li>Design and refine together</li>
+      <li>Hand over ready-to-use files</li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let's make something</h2>
+  <p class="sub">Write your idea below, then copy it and send it to me.</p>
+  <form id="form">
+    <input name="name" placeholder="Your name" aria-label="Your name" required>
+    <textarea name="msg" rows="4" placeholder="Tell me about your project" aria-label="Your message" required></textarea>
+    <button class="btn fill" type="submit">Copy message</button>
+    <p id="note" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Khushi · Made in Lucknow</footer>
+
+<script>
+const root = document.documentElement, themeBtn = document.getElementById('theme');
+function setTheme(t){ root.dataset.theme = t; themeBtn.textContent = t === 'dark' ? 'Light mode' : 'Dark mode'; }
+setTheme(matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+themeBtn.onclick = () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+
+const h = new Date().getHours();
+document.getElementById('greet').textContent = 'Namaste, ' + (h < 12 ? 'good morning' : h < 17 ? 'good afternoon' : 'good evening');
+document.getElementById('year').textContent = new Date().getFullYear();
+
+document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.card').forEach(c => c.hidden = b.dataset.f !== 'all' && c.dataset.c !== b.dataset.f);
+});
+
+document.getElementById('form').onsubmit = async e => {
+  e.preventDefault();
+  const f = e.target, note = document.getElementById('note');
+  const text = 'Hi Khushi, I am ' + f.name.value + '. ' + f.msg.value;
+  try { await navigator.clipboard.writeText(text); note.textContent = 'Copied. Now paste it in your chat with me.'; }
+  catch { note.textContent = text; }
+};
+</script>
+</body>
+</html>
